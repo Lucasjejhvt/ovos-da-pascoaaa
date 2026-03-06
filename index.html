@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja de Ovos de Páscoa</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#fff8f0;
+text-align:center;
+}
+
+header{
+background:#6b2d16;
+color:white;
+padding:25px;
+}
+
+.banner{
+background:#ffcc70;
+padding:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+padding:15px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+color:#e63946;
+font-size:22px;
+font-weight:bold;
+}
+
+button{
+background:#25d366;
+border:none;
+padding:12px;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.pix{
+background:#fff;
+margin:30px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#6b2d16;
+color:white;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🐰 Mega Loja de Ovos de Páscoa</h1>
+<p>Promoções imperdíveis de Páscoa</p>
+</header>
+
+<div class="banner">
+🔥 Promoção Especial – Ovos a partir de R$17,99 🔥
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="https://i.imgur.com/9Jg6p4Y.jpg">
+<h3>Ovo de Chocolate Clássico</h3>
+<p class="price">R$17,99</p>
+<button onclick="comprar()">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/wf6K8sl.jpg">
+<h3>Ovo Trufado Gourmet</h3>
+<p class="price">R$29,99</p>
+<button onclick="comprar()">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/Qf3pT3J.jpg">
+<h3>Ovo Recheado Especial</h3>
+<p class="price">R$39,99</p>
+<button onclick="comprar()">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://i.imgur.com/4ZQZ4Fm.jpg">
+<h3>Kit 3 Ovos Premium</h3>
+<p class="price">R$59,99</p>
+<button onclick="comprar()">Comprar</button>
+</div>
+
+</div>
+
+<div class="pix">
+<h2>💳 Pagamento via Pix</h2>
+<p>Envie o pagamento para:</p>
+<h3>98459449149</h3>
+<p>Após o pagamento envie o comprovante no WhatsApp.</p>
+</div>
+
+<footer>
+© 2026 Loja de Ovos de Páscoa
+</footer>
+
+<script>
+function comprar(){
+alert("Para comprar faça o pagamento via Pix: 98459449149");
+}
+</script>
+
+</body>
+</html>
